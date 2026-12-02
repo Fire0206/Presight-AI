@@ -74,7 +74,7 @@ Windows、macOS 和 Linux 的安装、启动及测试步骤见 [`demo/README.md`
 
 仓库还提供两个可单独复用的前端/计算示例：[AnswerRenderer.vue](demo/frontend/src/components/AnswerRenderer.vue) 将 Markdown 标题、段落、列表、表格、引用和代码块安全地渲染为对话内容；[holding-accounting.mjs](examples/holding-accounting.mjs) 演示如何从确认净值快照计算份额、成本、累计收益，并在估值有效时临时计算当日变化。后者不处理交易日历和待确认交易，使用前应按自己的业务规则扩展。运行 `npm test` 可检查行情格式化、持仓计算和回答解析。
 
-本地模型 API 默认关闭。配置方法和运行边界见 [`demo/README.md`](demo/README.md)。示例服务仅供本机开发，未提供用户认证或公网滥用防护；不要把它直接暴露到互联网。
+本地模型 API 默认关闭。配置方法和运行边界见 [`demo/README.md`](demo/README.md)。
 
 根目录示例测试：
 
